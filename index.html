@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meta Ads Playbook — ₹699 | Socixmedia</title>
+<meta name="description" content="The exact Meta Ads system used to generate ₹210Cr+ in property sales. Get the Playbook for ₹699." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@500;600;700&family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --purple:#5e17eb;
+    --black:#000;
+    --gold:#d4af37;
+    --gold-bright:#ffd700;
+    --white:#fff;
+    --grey:#8a8a8a;
+    --light:#f5f5f5;
+  }
+  html{scroll-behavior:smooth;}
+  body{font-family:'Inter',sans-serif;background:#fff;color:#000;font-weight:700;line-height:1.4;padding-top:54px;}
+  h1,h2,h3,h4{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.05;}
+  .display{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;}
+
+  .topbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:#000;color:#fff;padding:14px 16px;text-align:center;font-family:'Oswald',sans-serif;font-weight:700;font-size:15px;letter-spacing:1px;text-transform:uppercase;border-bottom:2px solid var(--gold);box-shadow:0 4px 20px rgba(94,23,235,.4);}
+  .topbar .timer{color:var(--gold-bright);font-size:18px;margin-left:8px;}
+  .container{max-width:1100px;margin:0 auto;padding:0 20px;}
+
+  .hero{padding:70px 20px 80px;text-align:center;background:radial-gradient(ellipse at top,#f3eefe 0%,#fff 60%);border-bottom:1px solid #eee;}
+  .hero .badge{display:inline-block;background:#000;color:#fff;padding:8px 18px;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:2px;font-size:12px;margin-bottom:24px;border:2px solid var(--gold);}
+  .hero h1{font-size:clamp(38px,6vw,72px);color:#000;margin-bottom:20px;}
+  .hero h1 .accent{color:var(--purple);}
+  .hero h1 .gold{color:var(--gold);}
+  .hero .sub{font-size:clamp(16px,2vw,20px);font-weight:800;color:#333;max-width:720px;margin:0 auto 36px;}
+
+  .cta-btn{display:inline-block;background:linear-gradient(135deg,var(--purple) 0%,#000 100%);color:#fff;font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(16px,2.2vw,22px);text-transform:uppercase;letter-spacing:1.5px;padding:22px 44px;border:3px solid var(--gold);border-radius:6px;text-decoration:none;cursor:pointer;animation:goldPulse 1.8s infinite;transition:transform .2s ease;}
+  .cta-btn:hover{transform:translateY(-2px) scale(1.02);}
+  .cta-btn.disabled{background:#444;color:#bbb;border-color:#666;animation:none;box-shadow:none;cursor:not-allowed;}
+  .cta-secondary{display:inline-block;margin-top:14px;background:#000;color:var(--gold);font-family:'Oswald',sans-serif;font-weight:700;font-size:16px;text-transform:uppercase;letter-spacing:1px;padding:14px 28px;border:2px solid var(--gold);border-radius:6px;text-decoration:none;cursor:pointer;}
+  @keyframes goldPulse{
+    0%{box-shadow:0 0 0 0 rgba(212,175,55,.8),0 0 30px rgba(212,175,55,.4);}
+    70%{box-shadow:0 0 0 18px rgba(212,175,55,0),0 0 50px rgba(212,175,55,.2);}
+    100%{box-shadow:0 0 0 0 rgba(212,175,55,0);}
+  }
+
+  .timer-section{background:#000;color:#fff;padding:50px 20px;text-align:center;}
+  .timer-section .label{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-size:14px;margin-bottom:18px;}
+  .timer-big{font-family:'Bebas Neue',sans-serif;font-size:clamp(80px,15vw,160px);color:var(--gold-bright);line-height:1;text-shadow:0 0 40px rgba(255,215,0,.5);}
+  .timer-section .note{margin-top:14px;color:#aaa;font-size:14px;letter-spacing:1px;text-transform:uppercase;}
+  .timer-expired{color:#ff4444 !important;font-size:clamp(32px,5vw,52px) !important;text-shadow:none !important;}
+
+  .pain{padding:80px 20px;background:#fff;text-align:center;}
+  .pain h2{font-size:clamp(32px,5vw,56px);margin-bottom:50px;color:#000;}
+  .pain h2 .accent{color:var(--purple);}
+  .pain-grid{display:grid;gap:20px;max-width:800px;margin:0 auto;}
+  .pain-item{background:#fafafa;border-left:6px solid var(--purple);padding:24px 28px;text-align:left;font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(18px,2.4vw,24px);text-transform:uppercase;color:#000;display:flex;align-items:center;gap:16px;}
+  .pain-item .x{color:#ff2d2d;font-size:32px;font-weight:900;}
+
+  .inside{padding:80px 20px;background:#000;color:#fff;text-align:center;}
+  .inside h2{font-size:clamp(34px,5vw,60px);margin-bottom:14px;}
+  .inside h2 .gold{color:var(--gold);}
+  .inside p.lead{color:#bbb;margin-bottom:50px;font-weight:700;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;max-width:1000px;margin:0 auto;}
+  .card{background:linear-gradient(180deg,#111 0%,#000 100%);border:2px solid #2a2a2a;border-radius:8px;padding:28px;text-align:left;transition:border-color .3s ease, transform .3s ease;}
+  .card:hover{border-color:var(--gold);transform:translateY(-4px);}
+  .card .check{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--purple);color:#fff;font-size:22px;font-weight:900;margin-bottom:16px;border:2px solid var(--gold);}
+  .card h3{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:22px;margin-bottom:8px;color:var(--gold);}
+  .card p{color:#ccc;font-weight:600;font-size:14px;}
+
+  .authority{padding:80px 20px;background:#fff;text-align:center;}
+  .authority h2{font-size:clamp(32px,5vw,56px);margin-bottom:50px;}
+  .authority h2 .accent{color:var(--purple);}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1000px;margin:0 auto 70px;}
+  .stat{background:#000;color:#fff;padding:36px 24px;border-radius:8px;border-top:4px solid var(--gold);}
+  .stat .num{font-family:'Bebas Neue',sans-serif;font-size:54px;color:var(--gold-bright);line-height:1;}
+  .stat .lbl{margin-top:10px;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:14px;color:#ddd;}
+  .testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1100px;margin:0 auto;}
+  .t-card{background:#fafafa;padding:26px;border-radius:8px;text-align:left;border-left:5px solid var(--purple);}
+  .t-card .stars{color:var(--gold);font-size:18px;margin-bottom:10px;}
+  .t-card p{font-weight:700;color:#222;margin-bottom:14px;font-size:15px;}
+  .t-card .who{font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:13px;color:var(--purple);letter-spacing:1px;}
+
+  .guarantee{padding:60px 20px;text-align:center;background:linear-gradient(135deg,var(--purple) 0%,#000 100%);color:#fff;}
+  .guarantee h2{font-size:clamp(30px,4.5vw,48px);color:var(--gold-bright);margin-bottom:16px;}
+  .guarantee p{max-width:700px;margin:0 auto;font-weight:700;font-size:17px;color:#eee;}
+  .guarantee .seal{display:inline-flex;align-items:center;justify-content:center;width:90px;height:90px;border-radius:50%;background:var(--gold);color:#000;font-family:'Bebas Neue',sans-serif;font-size:14px;border:4px solid #fff;line-height:1;text-align:center;padding:10px;margin-bottom:20px;}
+
+  .pricing{padding:80px 20px;background:#fff;text-align:center;}
+  .pricing h2{font-size:clamp(34px,5vw,60px);margin-bottom:40px;}
+  .price-box{max-width:520px;margin:0 auto;background:#000;color:#fff;padding:50px 30px;border-radius:12px;border:3px solid var(--gold);box-shadow:0 20px 60px rgba(94,23,235,.25);}
+  .price-old{color:#888;text-decoration:line-through;font-size:28px;font-family:'Oswald',sans-serif;}
+  .price-new{font-family:'Bebas Neue',sans-serif;font-size:clamp(80px,14vw,140px);color:var(--gold-bright);line-height:1;margin:10px 0;text-shadow:0 0 30px rgba(255,215,0,.5);}
+  .price-save{display:inline-block;background:var(--purple);color:#fff;padding:8px 20px;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:1.5px;font-size:14px;margin-bottom:24px;border-radius:4px;}
+  .price-timer{margin:24px 0;font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--gold-bright);}
+
+  .form-section{padding:70px 20px;background:#fafafa;text-align:center;}
+  .form-section h2{font-size:clamp(28px,4vw,44px);margin-bottom:10px;}
+  .form-section p.lead{color:#555;margin-bottom:30px;font-weight:700;}
+  form.lead-form{max-width:520px;margin:0 auto;text-align:left;background:#fff;padding:34px;border-radius:10px;border:2px solid #eee;box-shadow:0 10px 40px rgba(0,0,0,.06);}
+  .lead-form label{display:block;font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:12px;letter-spacing:1.5px;color:#000;margin-bottom:6px;margin-top:14px;}
+  .lead-form input{width:100%;padding:14px 16px;border:2px solid #ddd;border-radius:6px;font-family:'Inter',sans-serif;font-weight:700;font-size:15px;transition:border-color .2s;}
+  .lead-form input:focus{outline:none;border-color:var(--purple);}
+  .lead-form .error{color:#ff2d2d;font-size:12px;margin-top:4px;font-weight:700;display:none;}
+  .lead-form button{width:100%;margin-top:24px;background:linear-gradient(135deg,var(--purple) 0%,#000 100%);color:#fff;border:3px solid var(--gold);border-radius:6px;padding:18px;font-family:'Oswald',sans-serif;font-weight:700;font-size:18px;text-transform:uppercase;letter-spacing:1.5px;cursor:pointer;animation:goldPulse 1.8s infinite;}
+
+  .razorpay-wrap{display:none;text-align:center;margin-top:24px;}
+  .razorpay-wrap.active{display:block;}
+  .razorpay-wrap h3{font-family:'Oswald',sans-serif;color:var(--purple);font-size:20px;text-transform:uppercase;margin-bottom:14px;}
+
+  .final{padding:80px 20px;text-align:center;background:#000;color:#fff;}
+  .final h2{font-size:clamp(34px,5.5vw,64px);margin-bottom:14px;}
+  .final h2 .gold{color:var(--gold-bright);}
+  .final p{color:#bbb;font-weight:700;margin-bottom:24px;}
+  .final .timer-big{font-size:clamp(60px,10vw,110px);margin:20px 0 30px;}
+
+  footer{padding:30px 20px;background:#000;color:#666;text-align:center;font-size:13px;border-top:1px solid #222;}
+  footer span{color:var(--gold);}
+
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease, transform .8s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+
+  @media (max-width:640px){
+    .topbar{font-size:13px;padding:12px 10px;}
+    .topbar .timer{font-size:16px;}
+    body{padding-top:50px;}
+    .cta-btn{width:100%;padding:20px 16px;}
+    .pain-item{font-size:18px;padding:20px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  ⚡ Offer Expires In: <span class="timer" data-timer>05:00</span>
+</div>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge">By Socixmedia · Real Estate Performance Marketing</span>
+    <h1>The Exact <span class="accent">Meta Ads System</span> We Used to Generate <span class="gold">₹210Cr+</span> in Property Sales</h1>
+    <p class="sub">Now available as a step-by-step Playbook — for just <span style="color:var(--purple)">₹699</span>. No fluff. No theory. Just what actually closes crore-level buyers.</p>
+    <a href="#buy" class="cta-btn" data-cta>GET INSTANT ACCESS — ₹699 ONLY</a>
+  </div>
+</section>
+
+<section class="timer-section">
+  <div class="label">⏳ This Deal Self-Destructs In</div>
+  <div class="timer-big" data-timer-big>05:00</div>
+  <div class="note">After this, the price reverts to ₹4,999</div>
+</section>
+
+<section class="pain">
+  <div class="container">
+    <h2 class="reveal">Still Burning Ad Budget On <span class="accent">Junk Leads?</span></h2>
+    <div class="pain-grid">
+      <div class="pain-item reveal"><span class="x">❌</span> Running Meta Ads for Real Estate & Getting Junk Leads?</div>
+      <div class="pain-item reveal"><span class="x">❌</span> Wasting Budget on Clicks That Never Convert?</div>
+      <div class="pain-item reveal"><span class="x">❌</span> Competitors Stealing Your Crore-Level Buyers?</div>
+      <div class="pain-item reveal"><span class="x">❌</span> Tired of "Just Asking" Leads With No Intent?</div>
+    </div>
+  </div>
+</section>
+
+<section class="inside">
+  <div class="container">
+    <h2 class="reveal">What's Inside The <span class="gold">Playbook</span></h2>
+    <p class="lead reveal">6 battle-tested systems — used on ₹15Cr+ of live Meta Ad spend.</p>
+    <div class="cards">
+      <div class="card reveal"><div class="check">✓</div><h3>HNI Audience Targeting</h3><p>Find crore-level property buyers, not window shoppers.</p></div>
+      <div class="card reveal"><div class="check">✓</div><h3>High-Converting Creatives</h3><p>The exact ad formats that stop the scroll for luxury buyers.</p></div>
+      <div class="card reveal"><div class="check">✓</div><h3>Lead Qualification Funnels</h3><p>Filter out tire-kickers before they hit your sales team.</p></div>
+      <div class="card reveal"><div class="check">✓</div><h3>Budget Scaling Strategies</h3><p>Scale from ₹1K/day to ₹50K/day without breaking ROAS.</p></div>
+      <div class="card reveal"><div class="check">✓</div><h3>Retargeting Systems</h3><p>The 7-touch retargeting flow that closes warm buyers.</p></div>
+      <div class="card reveal"><div class="check">✓</div><h3>Proven Ad Copy Frameworks</h3><p>Plug-and-play scripts that have generated ₹210Cr+ in sales.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="authority">
+  <div class="container">
+    <h2 class="reveal">Why <span class="accent">Socixmedia?</span></h2>
+    <div class="stats">
+      <div class="stat reveal"><div class="num">₹15Cr+</div><div class="lbl">In Meta Ads Managed</div></div>
+      <div class="stat reveal"><div class="num">100+</div><div class="lbl">Real Estate Campaigns</div></div>
+      <div class="stat reveal"><div class="num">₹210Cr+</div><div class="lbl">In Property Sales Generated</div></div>
+    </div>
+    <div class="testimonials">
+      <div class="t-card reveal"><div class="stars">★★★★★</div><p>"Lead quality jumped 4x in 2 weeks. The HNI targeting section alone is worth 10x the price."</p><div class="who">— Rohan M., Builder · Pune</div></div>
+      <div class="t-card reveal"><div class="stars">★★★★★</div><p>"Finally a playbook written by people who have actually run crores in ads. Practical, no fluff."</p><div class="who">— Priya S., Real Estate Marketing Head · Mumbai</div></div>
+      <div class="t-card reveal"><div class="stars">★★★★★</div><p>"Closed two ₹3Cr+ flats from leads generated using their retargeting system. Insane value."</p><div class="who">— Aakash D., Channel Partner · Bangalore</div></div>
+      <div class="t-card reveal"><div class="stars">★★★★★</div><p>"Every page hits. Clear, sharp, and immediately actionable. We pulled ROAS from 1.8 to 6.2."</p><div class="who">— Karan V., Director · Gurgaon</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="guarantee">
+  <div class="container">
+    <div class="seal">100% MONEY BACK</div>
+    <h2>No Questions Asked. Period.</h2>
+    <p>If you don't find at least ₹699 worth of value in the first 30 minutes — email us and we'll refund every rupee, instantly.</p>
+  </div>
+</section>
+
+<section class="pricing" id="buy">
+  <div class="container">
+    <h2 class="reveal">Get The Playbook Now</h2>
+    <div class="price-box reveal">
+      <div class="price-old">₹4,999</div>
+      <div class="price-new">₹699</div>
+      <div class="price-save">You Save ₹4,300 Today</div>
+      <div style="color:#aaa;font-size:13px;letter-spacing:1px;text-transform:uppercase;font-family:'Oswald',sans-serif;">Offer expires in</div>
+      <div class="price-timer" data-timer-big>05:00</div>
+      <a href="#form" class="cta-btn" data-cta>YES! I WANT THE PLAYBOOK — ₹699</a>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="form">
+  <div class="container">
+    <h2>One Step Away.</h2>
+    <p class="lead">Enter your details to unlock instant checkout.</p>
+    <form class="lead-form" id="leadForm" novalidate>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+      <div class="error" data-err="name">Please enter your name.</div>
+
+      <label for="phone">Phone Number (India)</label>
+      <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" maxlength="10" required>
+      <div class="error" data-err="phone">Enter a valid 10-digit Indian mobile number.</div>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      <div class="error" data-err="email">Please enter a valid email.</div>
+
+      <button type="submit">Continue To Payment →</button>
+    </form>
+
+    <div class="razorpay-wrap" id="razorpayWrap">
+      <h3>✓ Details Saved. Pay Now To Get Instant Access ↓</h3>
+      <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_SqjxNelrvGqtPr" async></script></form>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="container">
+    <h2>Don't Miss <span class="gold">₹4,300 OFF</span></h2>
+    <p>This offer disappears when the timer hits zero.</p>
+    <div class="timer-big" data-timer-big>05:00</div>
+    <a href="#form" class="cta-btn" data-cta>GRAB THE PLAYBOOK — ₹699</a>
+  </div>
+</section>
+
+<footer>© Socixmedia · Real Estate Performance Marketing · Built for <span>conversions</span>, not compliments.</footer>
+
+<script>
+  const DURATION = 5 * 60;
+  let remaining = DURATION;
+  const smallTimers = document.querySelectorAll('[data-timer]');
+  const bigTimers = document.querySelectorAll('[data-timer-big]');
+  const ctas = document.querySelectorAll('[data-cta]');
+  const fmt = s => `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+  function render(){
+    const t = fmt(remaining);
+    smallTimers.forEach(e=>e.textContent=t);
+    bigTimers.forEach(e=>{e.textContent=t;e.classList.remove('timer-expired');});
+  }
+  function expire(){
+    smallTimers.forEach(e=>e.textContent='EXPIRED');
+    bigTimers.forEach(e=>{e.textContent='OFFER EXPIRED — Price reverts to ₹4,999';e.classList.add('timer-expired');});
+    ctas.forEach(c=>{c.classList.add('disabled');c.textContent='OFFER EXPIRED';c.setAttribute('href','#');});
+    setTimeout(reset,4000);
+  }
+  function reset(){
+    remaining=DURATION;
+    ctas.forEach(c=>c.classList.remove('disabled'));
+    const labels=['GET INSTANT ACCESS — ₹699 ONLY','YES! I WANT THE PLAYBOOK — ₹699','GRAB THE PLAYBOOK — ₹699'];
+    ctas.forEach((c,i)=>{c.textContent=labels[i]||labels[0];c.setAttribute('href',i===0?'#buy':'#form');});
+    render();start();
+  }
+  let intervalId;
+  function start(){
+    clearInterval(intervalId);
+    intervalId=setInterval(()=>{remaining--;if(remaining<=0){clearInterval(intervalId);render();expire();}else render();},1000);
+  }
+  render();start();
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  const form=document.getElementById('leadForm');
+  const rzpWrap=document.getElementById('razorpayWrap');
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    let ok=true;
+    const name=form.name.value.trim(),phone=form.phone.value.trim(),email=form.email.value.trim();
+    document.querySelectorAll('.error').forEach(el=>el.style.display='none');
+    if(name.length<2){document.querySelector('[data-err="name"]').style.display='block';ok=false;}
+    if(!/^[6-9]\d{9}$/.test(phone)){document.querySelector('[data-err="phone"]').style.display='block';ok=false;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){document.querySelector('[data-err="email"]').style.display='block';ok=false;}
+    if(!ok)return;
+    rzpWrap.classList.add('active');
+    const btn=form.querySelector('button');
+    btn.textContent='✓ Continue Below ↓';btn.disabled=true;btn.style.animation='none';btn.style.background='#888';
+    setTimeout(()=>rzpWrap.scrollIntoView({behavior:'smooth',block:'center'}),200);
+  });
+  document.getElementById('phone').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,10);});
+</script>
+</body>
+</html>
+```
+
+Save as `index.html` and open — fully standalone, no build step needed.
